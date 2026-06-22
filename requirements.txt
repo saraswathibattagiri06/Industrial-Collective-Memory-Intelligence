@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+networkx
+fastapi
+uvicorn
+pydantic
+pyyaml
+streamlit
+plotly
+faiss-cpu
+sentence-transformers
+pypdf

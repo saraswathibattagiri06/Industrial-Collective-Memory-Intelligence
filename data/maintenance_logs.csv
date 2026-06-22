@@ -1,0 +1,2 @@
+machine_id,component,symptom,cause,repair,success,downtime_hours
+EXC-01,Hydraulic System,Pressure drop and high oil temperature,Clogged hydraulic filter,Oil flush and filter replacement,True,3.5

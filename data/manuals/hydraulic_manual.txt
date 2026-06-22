@@ -1,0 +1,23 @@
+
+Hydraulic Pressure Troubleshooting Manual
+
+Symptoms:
+- Pressure drop
+- High oil temperature
+- Increased vibration
+- Slow actuator response
+
+Possible Causes:
+- Clogged hydraulic filter
+- Oil contamination
+- Pump cavitation
+- Relief valve malfunction
+- Internal leakage
+
+Recommended Actions:
+1. Check hydraulic oil level.
+2. Inspect filter blockage.
+3. Test oil contamination.
+4. Inspect pump noise and cavitation.
+5. Replace filter if clogged.
+6. Flush hydraulic oil if contaminated.
