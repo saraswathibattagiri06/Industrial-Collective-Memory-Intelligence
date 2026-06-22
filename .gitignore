@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+
+# Streamlit
+.streamlit/
+
+# Generated memory
+industrial_memory/*.json
+
+# Generated sync packets
+sync_bus/*.json
+
+# FAISS index (optional)
+copilot/vector_db/*.faiss
+
+# Large raw hydraulic files
+data/raw/hydraulic/
+
+# OS
+.DS_Store
+Thumbs.db
